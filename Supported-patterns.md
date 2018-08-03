@@ -26,6 +26,7 @@ SourceForge
 Software Updates (excluding antiviruses)
 Apple Updates
 Most socials
+Most heavy images/media, JS, CSS
 ```
 
 Squid's ACL's included (see README).
