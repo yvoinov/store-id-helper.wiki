@@ -1,5 +1,6 @@
 Helper supports (including but not limited to) the following patterns:
 
+```
 Generic advertisings
 JQuery
 Google services - Blogger, Maps, Earth, common (excluding YouTube)
@@ -19,10 +20,14 @@ IMDB
 CDN's - Akamai, LLNWD, other generic CDN's
 DailyMotion
 Flickr
+Tumblr/Tumbr.io
 Java
 SourceForge
 Software Updates (excluding antiviruses)
 Apple Updates
 Most socials
+```
 
 Squid's ACL's included (see README).
+
+**Note:** _Netflix / YouTube are not supported due to active caching counteraction_
