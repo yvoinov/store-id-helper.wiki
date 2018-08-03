@@ -3,7 +3,7 @@ Helper supports (including but not limited to) the following patterns:
 ```
 Generic advertisings
 JQuery
-Google services - Blogger, Maps, Earth, common (excluding YouTube)
+Google services - Blogger, Maps, Earth, common (excluding YouTube videos)
 Yahoo (including media)
 Vimeo
 Facebook (including media and videos)
@@ -30,4 +30,4 @@ Most socials
 
 Squid's ACL's included (see README).
 
-**Note:** _Netflix / YouTube are not supported due to active caching counteraction_
+**Note:** _Netflix / YouTube videos are not supported due to active caching counteraction_
