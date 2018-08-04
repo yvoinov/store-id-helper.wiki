@@ -21,7 +21,7 @@ CDN's - Akamai, LLNWD, other generic CDN's
 DailyMotion
 Flickr
 Tumblr/Tumbr.io
-Java
+Java downloads
 SourceForge
 Software Updates (excluding antiviruses)
 Apple Updates
