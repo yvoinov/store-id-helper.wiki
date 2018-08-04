@@ -34,3 +34,5 @@ Squid's ACL's included (see README).
 **Note:** _Netflix / YouTube videos are not supported due to active caching counteraction by these companies_
 
 **Note:** _The helper does not require separate rules for each and every video- or media hosting on the Internet, since it has an advanced set of generic patterns_
+
+**Note:** _The helper does not support updates to Windows and antivirus programs due to the short period of relevance of these data_
