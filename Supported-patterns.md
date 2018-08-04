@@ -23,8 +23,8 @@ Flickr
 Tumblr/Tumbr.io
 Java downloads
 SourceForge
-Software Updates and downloads (excluding antiviruses - see notes)
 Apple Updates
+Software Updates and downloads (excluding antiviruses - see notes)
 Most socials
 Most heavy images/media, JS, CSS
 ```
