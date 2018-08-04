@@ -3,10 +3,10 @@ Helper supports (including but not limited to) the following patterns:
 ```
 Generic advertisings
 JQuery
-Google services - Blogger, Maps, Earth, common (excluding YouTube videos - see notes below)
-Yahoo (including media)
+Google services - Blogger, Maps, Earth, common (excluding YouTube videos - see notes)
+Yahoo (including media - see notes)
 Vimeo
-Facebook (including media and videos)
+Facebook (including media and videos - see notes)
 Instagram
 VK
 Mail.ru
