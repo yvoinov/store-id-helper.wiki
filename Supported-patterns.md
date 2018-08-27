@@ -1,7 +1,7 @@
 Helper supports (including but not limited to) the following patterns:
 
 ```
-Generic advertisings
+Generic advertisments
 JQuery
 Google services - Blogger, Maps, Earth, common (excluding YouTube videos - see notes)
 Yahoo (including media - see notes)
@@ -12,9 +12,7 @@ VK
 Mail.ru
 OK.ru
 Livejournal
-Yandex Maps
-2Gis
-MS Maps
+Yandex Maps/Bing Maps/2Gis
 MSN
 IMDB
 CDN's - Akamai, LLNWD, other generic CDN's
