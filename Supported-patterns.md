@@ -13,6 +13,7 @@ Mail.ru
 OK.ru
 Livejournal
 Yandex Maps/Bing Maps/2Gis
+OpenStreetMap
 MSN
 IMDB
 CDN's - Akamai, LLNWD, other generic CDN's
@@ -33,6 +34,6 @@ Squid's ACL's included (see README).
 
 **Note 2:** _The helper does not require separate rules for each and every video- or media hosting on the Internet, since it has an advanced set of generic patterns_
 
-**Note 3:** _The helper does not support updates to Windows and antivirus programs due to the short period of relevance of these data_
+**Note 3:** _The helper does not support Windows updates and antivirus updates due to the short period of relevance of these data_
 
 **Note 4:** _Supported patterns can be customized at the request of the customer with a support contract_
