@@ -12,8 +12,7 @@ VK
 Mail.ru
 OK.ru
 Livejournal
-Yandex Maps/Bing Maps/2Gis
-OpenStreetMap
+Yandex Maps/Bing Maps/2Gis/OpenStreetMap
 MSN
 IMDB
 CDN's - Akamai, LLNWD, other generic CDN's
