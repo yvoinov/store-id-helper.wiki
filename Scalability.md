@@ -1,8 +1,8 @@
 On mid-range systems with x64 multicore-CPUs and DDR2 ECC RAM helper shows this performance results:
 
-4 cores - 530 requests/second
+4 cores - 120000 requests/second
 
-8 cores - 840 requests/second
+8 cores - 200000 requests/second
 
 This reqults got with default internal queue size (1024) with max latency 4 ms. Each request size is 1 Kb.
 
