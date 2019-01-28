@@ -1,6 +1,6 @@
 On mid-range systems with x64 multicore-CPUs and DDR2 ECC RAM helper shows this performance results:
 
-4 cores - 120000 requests/second
+4 cores - 105000 requests/second
 
 8 cores - 200000 requests/second
 
