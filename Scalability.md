@@ -10,4 +10,6 @@ If it is not enough, you can increase internal queue size up to 8192 slots.
 
 Due to helper uses MPMC-bounded queue, and each worker thread has own queue (with size from 1024 up to 8192), it is non-reasonable make internal queue too long. For better scalability it is recommended to increase hardware processing cores and/or it's clock speed. As you can see, helper scales almost linear (In accordance with the [Amdahl's law](https://en.wikipedia.org/wiki/Amdahl%27s_law)).
 
-Also, for uneven proxy load, you can plays with proxy external queue to compensate for load spikes.
+Workers use work-distribution and job-stealing strategies. Job stealing implemented by the algorithm round robin. This effectively prevents queues overflow.
+
+Also, for highly uneven proxy load, you can plays with proxy external queue to compensate for load spikes.
