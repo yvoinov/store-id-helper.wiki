@@ -23,8 +23,6 @@ Solaris SPARCv9
         libc.so.1 =>     /lib/64/libc.so.1
         libaio.so.1 =>   /lib/64/libaio.so.1
         libmd.so.1 =>    /lib/64/libmd.so.1
-        /platform/SUNW,Sun-Fire-V490/lib/sparcv9/libc_psr.so.1
-        /platform/SUNW,Sun-Fire-V490/lib/sparcv9/libmd_psr.so.1
 ```
 FreeBSD
 =======
