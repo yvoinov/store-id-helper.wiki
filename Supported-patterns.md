@@ -36,3 +36,5 @@ Squid's ACL's included (see README).
 **Note 3:** _The helper does not support Windows updates and antivirus updates due to the short period of relevance of these data_
 
 **Note 4:** _Supported patterns can be customized at the request of the customer with a support contract_
+
+**Note 5:** _Be careful with ACLs in squid.conf. If forwarding loop occurs, one of worker's threads can eat up RAM/CPU due to direct action architecture. Try to avoid forwarding loops._
